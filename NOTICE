@@ -1,0 +1,37 @@
+Parsifal
+Copyright (C) 2018-2026 Vitor Freitas
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License as published by the Free
+Software Foundation, version 3 of the License (AGPL-3.0-only), supplemented by
+the additional terms below. See the LICENSE file for the full license text.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU Affero General Public License for more details.
+
+Versions up to and including 2.2.1 were released under the MIT License and
+remain available under its terms.
+
+
+ADDITIONAL TERMS UNDER SECTION 7 OF THE GNU AFFERO GENERAL PUBLIC LICENSE
+
+The following additional terms apply to this program, as permitted by
+section 7 of the GNU Affero General Public License, version 3.
+
+a) Pursuant to section 7(e), this license does not grant any rights under
+   trademark law for the use of the name "Parsifal", the Parsifal logo or the
+   domain "parsif.al" (the "Marks"). Use of the Marks is governed exclusively
+   by the Parsifal Trademark Policy in the TRADEMARK.md file.
+
+b) Pursuant to section 7(c), any modified version of this program that is
+   conveyed to others, or that users interact with remotely through a
+   computer network, must be marked in reasonable ways as different from the
+   original version. In particular, such a modified version must not be
+   presented to its users under the name "Parsifal" or with the Parsifal
+   logo, except to state factually that it is based on Parsifal, as described
+   in the Parsifal Trademark Policy.
+
+These additional terms are not "further restrictions" within the meaning of
+section 7 of the license and may not be removed from copies of this program,
+or from modified versions of it, that are subject to them.

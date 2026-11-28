@@ -110,21 +110,19 @@ python manage.py createsuperuser
 
 ## License
 
-The source code is released under the [Functional Source License, Version 1.1, ALv2 Future License (FSL-1.1-ALv2)](https://github.com/vitorfs/parsifal/blob/master/LICENSE).
+The source code is released under the [GNU Affero General Public License v3.0](https://github.com/vitorfs/parsifal/blob/master/LICENSE)
+(AGPL-3.0-only), with additional terms under section 7 described in the [NOTICE](NOTICE) file.
 
 In short:
 
-- You can use, modify and self-host Parsifal for any purpose **other than a Competing Use**, which means
-  offering it, or something substantially similar, to others as a commercial product or service.
-- Internal use, non-commercial education and non-commercial research are explicitly allowed.
-- Each version automatically becomes available under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
-  two years after it is released.
+- You can use, modify and self-host Parsifal for any purpose, including on private servers, corporate networks
+  and universities.
+- If you distribute Parsifal, or let users interact with a modified version over a network (for example, as a
+  hosted service), you must make the complete corresponding source code available to those users under the
+  same license.
+- Commercial use is allowed, but the license grants no rights to the Parsifal name and logo. Forks and services
+  offered to the public or commercially must use a different name. See the [Trademark Policy](TRADEMARK.md).
 
 Versions up to and including 2.2.1 were released under the MIT License and remain available under its terms.
 
 The official hosted service is available at [parsif.al](https://parsif.al).
-
-### Trademark
-
-"Parsifal" and the Parsifal logo are not covered by the source code license. Forks and derived services must
-use a different name. See the [Trademark Policy](TRADEMARK.md) for details.

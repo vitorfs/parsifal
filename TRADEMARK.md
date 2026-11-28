@@ -3,32 +3,40 @@
 "Parsifal", the Parsifal logo and the domain [parsif.al](https://parsif.al) (the "Marks") identify the
 official Parsifal project and the official hosted service maintained by Vitor Freitas.
 
-The source code license ([FSL-1.1-ALv2](LICENSE), and the Apache License 2.0 that each version converts to)
-grants rights to the code only. It does **not** grant any right to use the Marks. This policy describes what
-is and is not allowed.
+The source code is licensed under the [GNU Affero General Public License v3.0](LICENSE). Under section 7(e)
+of that license, the license grants rights to the code only and **no rights to use the Marks** (see
+[NOTICE](NOTICE)). This policy describes what is and is not allowed.
 
 ## Allowed without permission
 
-- Referring to the project by name in a factual way, e.g. "built with Parsifal", "a fork of Parsifal" or
+- Running Parsifal, modified or not, under its own name **for internal use only**, for example on a private
+  server, inside a corporate network or for the members of a university or research group. The deployment
+  must not be offered to the general public or sold as a product or service.
+- Referring to the project by name in a factual way, for example "based on Parsifal", "a fork of Parsifal" or
   "compatible with Parsifal".
 - Using the name in articles, papers, tutorials, talks and academic citations.
-- Running an unmodified or modified copy for your own internal, non-commercial use, as long as it is not
-  presented to third parties as the official Parsifal service.
 
 ## Not allowed without prior written permission
 
 - Using "Parsifal", or a confusingly similar name, as the name of a product, service, company, domain or
-  social media account.
-- Offering a commercial product, service, hosting plan or license under the Parsifal name.
-- Using the Parsifal logo, or a modified version of it, in any product or service.
+  social media account offered to the public or for commercial purposes.
+- Offering a commercial product, hosted service, hosting plan, support plan or license under the Parsifal
+  name.
+- Using the Parsifal logo, or a modified version of it, in a product or service offered to the public or for
+  commercial purposes.
 - Implying that a fork, distribution or service is official, endorsed by or affiliated with the Parsifal
   project.
 
-## Forks
+## Forks and commercial services
 
-Forks are welcome under the terms of the [license](LICENSE), but a fork that is distributed or made available
-to others must use a different name and logo, and must not use the Marks in a way that could confuse users
-about its origin.
+Forks, commercial use and hosted services are welcome under the terms of the [license](LICENSE), including
+its obligation to make the complete source code available to users. Any fork or service that is distributed,
+offered to the public or used commercially must:
+
+1. use a different name and logo that cannot be confused with the Marks;
+2. remove the Marks from its user interface, emails, documentation and marketing materials, except for a
+   factual statement such as "based on Parsifal";
+3. not suggest that it is the official Parsifal project or service.
 
 ## Reporting misuse and requesting permission
 
