@@ -11,7 +11,11 @@ WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
 PARTICULAR PURPOSE. See the GNU Affero General Public License for more details.
 
 Versions up to and including 2.2.1 were released under the MIT License and
-remain available under its terms.
+remain available under its terms. Code contributed to the project under the
+MIT License, by Vitor Freitas and by other contributors, is incorporated into
+this program under the terms of that license, whose notice is reproduced at
+the end of this file as required by it. The list of contributors is available
+in the project's git history.
 
 
 ADDITIONAL TERMS UNDER SECTION 7 OF THE GNU AFFERO GENERAL PUBLIC LICENSE
@@ -35,3 +39,31 @@ b) Pursuant to section 7(c), any modified version of this program that is
 These additional terms are not "further restrictions" within the meaning of
 section 7 of the license and may not be removed from copies of this program,
 or from modified versions of it, that are subject to them.
+
+
+PRIOR LICENSE NOTICE (MIT)
+
+The following notice applies to the portions of this program that were
+released under the MIT License (versions up to and including 2.2.1):
+
+    MIT License
+
+    Copyright (c) 2018 Vitor Freitas
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
