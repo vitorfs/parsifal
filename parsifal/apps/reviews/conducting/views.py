@@ -1105,8 +1105,9 @@ def articles_selection_chart(request):
 def articles_per_year(request):
     review_id = request.GET["review-id"]
     review = get_object_or_404(Review, pk=review_id)
+    final_ids = list(review.get_final_selection_articles().values_list("id", flat=True))
     final_articles = (
-        review.get_final_selection_articles().values("year").annotate(count=Count("year")).order_by("-year")
+        Article.objects.filter(id__in=final_ids).values("year").annotate(count=Count("id")).order_by("-year")
     )
     articles = []
     for article in final_articles:
